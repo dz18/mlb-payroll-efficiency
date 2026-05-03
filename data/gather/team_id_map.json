@@ -1,0 +1,8 @@
+{
+    "ARI": 1,  "ATH": 2,  "ATL": 3,  "BAL": 4,  "BOS": 5,
+    "CHC": 6,  "CHW": 7,  "CIN": 8,  "CLE": 9,  "COL": 10,
+    "DET": 11, "HOU": 12, "KCR": 13, "LAA": 14, "LAD": 15,
+    "MIA": 16, "MIL": 17, "MIN": 18, "NYM": 19, "NYY": 20,
+    "PHI": 21, "PIT": 22, "SDP": 23, "SEA": 24, "SFG": 25,
+    "STL": 26, "TBR":  27, "TEX": 28, "TOR": 29, "WSH": 30
+}
